@@ -11,7 +11,6 @@
 ## Wireflow in figma 
 
 Ik had eerst verschillende opties nadat ik feedback had gekregen heb ik een optie gekozen. 
-<img width="564" alt="Scherm­afbeelding 2023-12-06 om 11 13 53" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/a99593b9-bc21-46f5-a216-506f38cafcfa">
 <img width="859" alt="Scherm­afbeelding 2023-12-06 om 11 00 48" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/20fc7ed9-d476-402a-96d1-7efc154241fc">
 <img width="884" alt="Scherm­afbeelding 2023-12-06 om 11 01 18" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/3c69fefa-e050-4c05-b93a-fcbaea85ed0c">
 <img width="819" alt="Scherm­afbeelding 2023-12-06 om 11 01 48" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/681e3033-a0e2-4dce-b5e0-0f596906bd04">
