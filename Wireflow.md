@@ -10,3 +10,9 @@ Ik had eerst verschillende opties nadat ik feedback had gekregen heb ik een opti
 gekozen optie:
 
 <img width="895" alt="Scherm­afbeelding 2023-12-06 om 11 21 10" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/d58cbf15-b25e-47f0-b896-f1af13f8ae5e">
+
+
+breakdown schets:
+
+<img width="689" alt="Scherm­afbeelding 2023-12-06 om 11 39 05" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/fcb297df-7ef2-4922-b587-58dfcef4a5d5">
+
