@@ -1,4 +1,4 @@
-## Definitions of done 
+## Definition of done 
 
 - [ ] Het is duidelijk wie de gebruiker is <br>
 - [ ] Er is een User Story geschreven van de interactie <br>
