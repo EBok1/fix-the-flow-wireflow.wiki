@@ -1,3 +1,13 @@
+## Definitions of done 
+
+- [ ] Het is duidelijk wie de gebruiker is <br>
+- [ ] Er is een User Story geschreven van de interactie <br>
+- [ ] Er is een Wireflow getekend met alle mogelijke output (states en/of schermen) <br>
+- [ ] Alle states hebben een nummer, titel en beschrijving <br>
+- [ ] De user flow en de interactie zijn goed weergegeven <br>
+- [ ] De opdracht is gedocumenteerd in de Readme van de deeltaak <br>
+
+
 ## Wireflow in figma 
 
 Ik had eerst verschillende opties nadat ik feedback had gekregen heb ik een optie gekozen. 
@@ -18,3 +28,6 @@ Ik had eerst verschillende opties nadat ik feedback had gekregen heb ik een opti
 
 <img width="689" alt="Scherm­afbeelding 2023-12-06 om 11 39 05" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/fcb297df-7ef2-4922-b587-58dfcef4a5d5">
 
+***
+
+## Feedback
