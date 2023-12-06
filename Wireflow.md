@@ -6,11 +6,13 @@ Ik had eerst verschillende opties nadat ik feedback had gekregen heb ik een opti
 <img width="884" alt="Scherm­afbeelding 2023-12-06 om 11 01 18" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/3c69fefa-e050-4c05-b93a-fcbaea85ed0c">
 <img width="819" alt="Scherm­afbeelding 2023-12-06 om 11 01 48" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/681e3033-a0e2-4dce-b5e0-0f596906bd04">
 
+***
 
 gekozen optie:
 
 <img width="895" alt="Scherm­afbeelding 2023-12-06 om 11 21 10" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/d58cbf15-b25e-47f0-b896-f1af13f8ae5e">
 
+***
 
 breakdown schets:
 
