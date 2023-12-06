@@ -1,4 +1,4 @@
-Wireflow in figma 
+## Wireflow in figma 
 
 Ik had eerst verschillende opties nadat ik feedback had gekregen heb ik een optie gekozen. 
 <img width="564" alt="Scherm­afbeelding 2023-12-06 om 11 13 53" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/a99593b9-bc21-46f5-a216-506f38cafcfa">
@@ -8,13 +8,13 @@ Ik had eerst verschillende opties nadat ik feedback had gekregen heb ik een opti
 
 ***
 
-gekozen optie:
+## gekozen optie:
 
-<img width="895" alt="Scherm­afbeelding 2023-12-06 om 11 21 10" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/d58cbf15-b25e-47f0-b896-f1af13f8ae5e">
+<img width="1200" alt="Scherm­afbeelding 2023-12-06 om 11 21 10" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/d58cbf15-b25e-47f0-b896-f1af13f8ae5e">
 
 ***
 
-breakdown schets:
+## breakdown schets:
 
 <img width="689" alt="Scherm­afbeelding 2023-12-06 om 11 39 05" src="https://github.com/EBok1/fix-the-flow-wireflow/assets/144004887/fcb297df-7ef2-4922-b587-58dfcef4a5d5">
 
